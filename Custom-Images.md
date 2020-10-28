@@ -1,5 +1,3 @@
-# Using Custom Gallery Images
-
 The gallery supports two modes:
 
 * Unsplash: loads the latest amazing photos live from Unsplash.com
