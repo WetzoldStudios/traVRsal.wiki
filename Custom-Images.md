@@ -1,3 +1,5 @@
+# Introduction
+
 The gallery supports two modes:
 
 * Unsplash: loads the latest photos live from Unsplash.com
@@ -10,6 +12,17 @@ The path where to store images on the device depends on the device:
 
 # Format
 
-Both PNG and JPG are supported. JPG has the advantage that also EXIF data is supported, showing up as the name, description and author.
+Both `PNG` and `JPG` are supported. JPG has the advantage that also `EXIF data` is supported, showing up as the name, description and author as well as correcting the rotation.
 
 Size plays an important role for memory consumption. Unsplash images are loaded with a `width of 1080px` right now so custom images should aim for roughly the same to ensure a smooth experience.
+
+# Extend
+
+It is possible to influence the gallery even more:
+
+* Custom sort order
+* Filtering of used images
+* Enhancing the metadata for each image
+* Adding an audio guide
+
+This is done by placing an additional `modding.json` file into the image folder. For all details, see the chapter on [Modding](Modding).
