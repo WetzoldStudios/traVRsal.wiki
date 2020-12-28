@@ -6,6 +6,8 @@ While creating a world is starting from scratch, modding is altering something t
 
 Modding always happens inside a `modding.json` file. This can either be placed into the root or one level deeper in a sub-directory. Multiple files will be combined into one automatically.
 
+It is recommendable to use an editor that can validate JSON files, like [Visual Studio Code](https://code.visualstudio.com/).
+
 # Features
 
 The following modding capabilities exist right now (for more please request these in the Discord).
