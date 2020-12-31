@@ -27,6 +27,9 @@ The `imageLink` attribute identifies the image to override. It is possible to ov
 Additional Properties:
 * `imageFilter` (enum): None, List (will only show images contained in imageData)
 * `imageOrder` (enum): Native (Default), List (will sort images like they are listed in imageData, unlisted ones at the end), Random, NameAsc, NameDesc, DateAsc, DateDesc
+* `speakNames` (bool): Will set `speak` property to the value of `name` if not set already
+* `speakLanguage` (enum): Language to be used for TTS, see [full list](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/language-support) (default: en-US)
+* `speakVoice` (enum): Speaker to be used for TTS, see [full list](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/language-support) (default: en-US-GuyNeural)
 
 ```
 {
