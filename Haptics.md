@@ -36,3 +36,5 @@ If some of the devices are not connected, the body/vest will be used instead.
 * `slowdown` (arms): when initiating time slowdown (tbd)
 * `startup` (all): upon game start
 * `world-loaded` (all): after world has been loaded and player can start to walk
+
+World builders can create `custom haptic files` to play when the player is hit.
