@@ -2,7 +2,9 @@
 
 This wiki describes end-user features of traVRsal.
 
-# Topics
+# Main Topics
 
-* [Leader-board Scoring](Scoring)
+Use the page list on the right side for navigation to all topics. The most prominent pages are:
+
 * [Custom Gallery Images](Custom-Images)
+* [Haptics](Haptics)
