@@ -22,7 +22,9 @@ The `imageLink` attribute identifies the image to override. It is possible to ov
 * `authorLink`
 * `ratingCount`
 * `audio`: path to a .wav file in the same or sub-directory
-* `speak`: text to be spoken by TTS
+* `speak`: text to be spoken by TTS. The global `speakLanguage` and `speakVoice` will be used if not otherwise set. It is possible to specify language and voice per entry, by prefixing the text with language and or voice, examples:
+  * en-US|Hello this is english text!
+  * de-DE|ru-RU-DmitryNeural|Hi das ist Deutsch, gesprochen mit russischem Akzent!
 
 Additional Properties:
 * `imageFilter` (enum): None, List (will only show images contained in imageData)
@@ -42,6 +44,30 @@ Additional Properties:
             "name": "My own custom very fancy description",
             "speak": "This is a really nice painting!",
             "audio": "Guide/picture1.wav"
+        }
+    ]
+}
+```
+
+A more elaborate example, showing how to change the TTS voice and also how to use the names as the text that should be spoken.
+
+```
+{
+    "imageOrder": "Random",
+    "speakNames": true,
+    "speakLanguage": "de-De",
+    "speakVoice": "ru-RU-DmitryNeural",
+    "imageData": [
+       {
+            "imageLink": "2020-01-01 12.01.29-1.jpg",
+            "author": "Mittwoch, 1. Januar 2020 12:01",
+            "name": "Here is where it all started."
+        },
+        {
+            "imageLink": "2020-01-01 16.26.53.jpg",
+            "author": "Mittwoch, 1. Januar 2020 16:26",
+            "name": "This was a great day!",
+            "speak": "This text will be spoken instead of the name in this case."
         }
     ]
 }
