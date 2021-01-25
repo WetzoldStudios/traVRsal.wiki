@@ -4,7 +4,7 @@ As of now, the game is available for Oculus Quest and Oculus Rift. It is possibl
 
 ## Setup Steps
 
-* Setup Revive
+* Setup Revive, set to Steam VR mode
 * Download PC version of traVRsal
 * Copy revive injector into the traVRsal folder
 
