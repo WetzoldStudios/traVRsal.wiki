@@ -13,5 +13,6 @@ As of now, the game is available for Oculus Quest and Oculus Rift. It is possibl
 ## Optional Steps
 * Add revive injector as 3rd party app to Steam and rename to "traVRsal" to make it easy to start directly from Steam
 * Add command line option pointing to traVRsal
+* Switch Revive to OpenXR mode in case the default mode does not work
 
 ![](Images/ReviveSteam.png)
