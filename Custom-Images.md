@@ -3,6 +3,7 @@
 The gallery supports two modes:
 
 * Unsplash: loads the latest photos live from Unsplash.com
+* GIPHY: show currently trending animated GIFs
 * Device: loads png and jpg images from your device
 
 The path where to store images on the device depends on the device:
