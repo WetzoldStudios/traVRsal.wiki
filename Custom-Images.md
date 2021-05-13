@@ -13,7 +13,7 @@ The path where to store images on the device depends on the device:
 
 # Format
 
-Both `PNG` and `JPG` are supported. JPG has the advantage that also `EXIF data` is read, showing up as the name, description and author and it will apply the correct rotation.
+Supported are `PNG`, `JPG` and `GIF`. JPG has the advantage that also `EXIF data` is read, showing up as the name, description and author and it will apply the correct rotation.
 
 Size plays an important role for memory consumption. Unsplash images are loaded with a `width of 1080px` right now so custom images should aim for roughly the same to ensure a smooth experience.
 
