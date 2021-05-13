@@ -11,7 +11,7 @@ The path where to store images on the device depends on the device:
 * Oculus Quest: `Android\data\com.wetzold.travrsal\files\UserImages`
 * PC: `C:\Users\YOURUSER\AppData\LocalLow\Wetzold Studios\traVRsal\UserImages`
 
-# Format
+# Formats
 
 Supported are `PNG`, `JPG` and `GIF`. JPG has the advantage that also `EXIF data` is read, showing up as the name, description and author and it will apply the correct rotation.
 
