@@ -4,7 +4,7 @@ While creating a world is starting from scratch, modding is altering something t
 
 # Location
 
-Modding always happens inside a `modding.json` file. This can either be placed into the root or one level deeper in a sub-directory. Multiple files will be combined into one automatically.
+Modding always happens inside a `modding.json` file. This can either be placed into the root (then `imageLink` needs to be prefixed with the directory name) or one level deeper in a sub-directory. Multiple files will be combined into one automatically.
 
 It is recommendable to use an editor that can validate JSON files, like [Visual Studio Code](https://code.visualstudio.com/).
 
@@ -17,7 +17,6 @@ The following modding capabilities exist right now (for more please request thes
 The `imageLink` attribute identifies the image to override. It is possible to override the following image data attributes: 
 
 * `name`
-* `description`
 * `author`
 * `authorLink`
 * `ratingCount`
