@@ -18,8 +18,6 @@ An amazing suite consisting of multiple devices. Supported are:
 
 If some of the devices are not connected, the body/vest will be used instead.
 
-NOTE: FOR NOW A [SIDELOADED COMPANION APP](https://sidequestvr.com/app/3165/bhaptics-vr-player) IS NEEDED ON QUEST IN ORDER TO BE ABLE TO CONNECT.
-
 # Available Sensations
 
 * `click` (arms): using pointer in menu
